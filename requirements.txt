@@ -1,0 +1,11 @@
+manim
+numpy
+#import numpy as np
+scikit-learn
+matplotlib
+Pillow
+#PIL 
+manim_ml
+git+https://github.com/paulgavrikov/visualkeras
+tensorflow
+keras
